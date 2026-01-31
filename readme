@@ -1,0 +1,65 @@
+<h1>Vowel Counter Web App</h1>
+The Vowel Counter Web App is a simple and interactive web application built using HTML, CSS, and JavaScript.
+It allows users to enter any text and instantly calculate the total number of vowels present in the input.
+
+
+#------------------------------------------------------------------------
+
+<h4>✨ Features</h4>
+
+User-friendly interface
+
+Real-time vowel counting on button click
+
+Clean and responsive layout
+
+Beginner-friendly JavaScript logic
+
+#------------------------------------------------------------------------
+
+<h4>🛠️ Technologies Used</h4>
+
+HTML5 – Page structure
+
+CSS3 – Styling and layout
+
+JavaScript (Vanilla) – Logic and DOM manipulation
+
+#------------------------------------------------------------------------
+
+<h4>🚀 How It Works</h4>
+
+User enters text into the textarea
+
+On clicking the “Check count” button
+
+JavaScript loops through the text
+
+The total number of vowels (a, e, i, o, u) is displayed on the screen
+
+#------------------------------------------------------------------------
+
+<h4>📂 Project Structure</h4>
+├── index.html
+├── index.css
+├── index.js
+
+#------------------------------------------------------------------------
+
+<h4>▶️ Usage</h4>
+
+Clone or download the repository
+
+Open index.html in any modern web browser
+
+Enter a string and click Check count
+
+#------------------------------------------------------------------------
+
+<h4>📌 Use Cases</h4>
+
+Learning JavaScript loops and conditions
+
+Practicing DOM manipulation
+
+Beginner web development projects
